@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #main-div{
+            width: 100%;
+            height: 100vh;
+        }
+
+        .newcolor{
+            background-color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- question-2 -->
+    <div id="main-div">
+        <button id="clr-btn">Change</button> <!-- button with id clr-btn -->
+    </div>
+    <script>
+        function changeback() {
+            document.getElementById("main-div").classList.toggle("newcolor");
+        }
+        document.getElementById("clr-btn").addEventListener("click", changeback);
+    </script>
+</body>
+
+</html>
